@@ -1,0 +1,7 @@
+file,source,sha256,bytes
+9UBC/9UBC.cif,https://files.rcsb.org/download/9UBC.cif,1a7f8cb64c09814d921adfdd11bee5be7920f930f3c3bab098c4b01176a43e87,226695
+9UBC/9UBC.fasta,https://www.rcsb.org/fasta/entry/9UBC/display,0b5f7edf7077e208af863f870f1ea1c55c284a3a92b33ba0c610e67b984d8b19,396
+9UBC/emd_64004.map,https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-64004/map/emd_64004.map.gz,2daa3fb7e6892bc58ed62ff83186c5c4d21397f8949fd6d7060731c4e261e5a5,8389632
+9WFO/9WFO.cif,https://files.rcsb.org/download/9WFO.cif,d477858b827060ae61ff3cf968f283abb1074aa0bb302cc997b39d3d5fa91ff7,645121
+9WFO/9WFO.fasta,https://www.rcsb.org/fasta/entry/9WFO/display,9b31715c608ecad4673fdc5d44687f7e1c75fdb97606a555c4eee319ded08279,863
+9WFO/emd_65933.map,https://ftp.ebi.ac.uk/pub/databases/emdb/structures/EMD-65933/map/emd_65933.map.gz,57b1ca62903bb13f342a6989f3deb12a98ea5ed75b1e947b6a517d2e11e7dd11,67109888

@@ -1,0 +1,1114 @@
+[
+  {
+    "sample": "9UBC",
+    "method": "MICA",
+    "stage": "before",
+    "reference_peptide_length": 15,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 195,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9UBC",
+    "method": "MICA",
+    "stage": "after",
+    "reference_peptide_length": 15,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 195,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9UBC",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "reference_peptide_length": 15,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 191,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9UBC",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "reference_peptide_length": 15,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 191,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9UBC",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "reference_peptide_length": 15,
+    "cutoff_A": 3,
+    "chains": {
+      "Ba": {
+        "length": 178,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Bb": {
+        "length": 116,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Bc": {
+        "length": 106,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Bd": {
+        "length": 92,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Be": {
+        "length": 27,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9UBC",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "reference_peptide_length": 15,
+    "cutoff_A": 3,
+    "chains": {
+      "Ba": {
+        "length": 178,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Bb": {
+        "length": 116,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Bc": {
+        "length": 106,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Bd": {
+        "length": 92,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Be": {
+        "length": 27,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "MICA",
+    "stage": "before",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 623,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "MICA",
+    "stage": "after",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 623,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 629,
+        "geometry": {
+          "count": 4,
+          "rmsd_A": 0.598,
+          "pairs": [
+            {
+              "ref": "E35",
+              "pred": "G613",
+              "distance_A": 0.373
+            },
+            {
+              "ref": "N36",
+              "pred": "V615",
+              "distance_A": 0.41
+            },
+            {
+              "ref": "A37",
+              "pred": "K616",
+              "distance_A": 0.557
+            },
+            {
+              "ref": "K39",
+              "pred": "G617",
+              "distance_A": 0.902
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 629,
+        "geometry": {
+          "count": 4,
+          "rmsd_A": 2.043,
+          "pairs": [
+            {
+              "ref": "H34",
+              "pred": "E614",
+              "distance_A": 1.667
+            },
+            {
+              "ref": "N36",
+              "pred": "V615",
+              "distance_A": 1.897
+            },
+            {
+              "ref": "A37",
+              "pred": "K616",
+              "distance_A": 2.232
+            },
+            {
+              "ref": "K39",
+              "pred": "G617",
+              "distance_A": 2.311
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 1,
+          "rmsd_A": 2.471,
+          "pairs": [
+            {
+              "ref": "E35",
+              "pred": "E614",
+              "distance_A": 2.471
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "Aa": {
+        "length": 447,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Ab": {
+        "length": 43,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Ba": {
+        "length": 13,
+        "geometry": {
+          "count": 12,
+          "rmsd_A": 0.645,
+          "pairs": [
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 0.915
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 0.584
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 0.611
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 0.794
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 0.754
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 0.492
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.422
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 0.224
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 0.683
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 1.002
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 0.477
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 0.272
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 12,
+          "rmsd_A": 0.645,
+          "pairs": [
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 0.915
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 0.584
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 0.611
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 0.794
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 0.754
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 0.492
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.422
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 0.224
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 0.683
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 1.002
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 0.477
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 0.272
+            }
+          ]
+        }
+      },
+      "Bb": {
+        "length": 4,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "Aa": {
+        "length": 447,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Ab": {
+        "length": 43,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      },
+      "Ba": {
+        "length": 13,
+        "geometry": {
+          "count": 13,
+          "rmsd_A": 0.99,
+          "pairs": [
+            {
+              "ref": "V30",
+              "pred": "V2",
+              "distance_A": 2.616
+            },
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 1.761
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 0.4
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 0.553
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 0.401
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 0.588
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 0.535
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.412
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 0.323
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 0.649
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 0.774
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 0.18
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 0.461
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 13,
+          "rmsd_A": 0.99,
+          "pairs": [
+            {
+              "ref": "V30",
+              "pred": "V2",
+              "distance_A": 2.616
+            },
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 1.761
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 0.4
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 0.553
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 0.401
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 0.588
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 0.535
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.412
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 0.323
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 0.649
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 0.774
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 0.18
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 0.461
+            }
+          ]
+        }
+      },
+      "Bb": {
+        "length": 4,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "MICA",
+    "stage": "docked",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 17,
+        "geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        },
+        "identity_geometry": {
+          "count": 0,
+          "rmsd_A": null,
+          "pairs": []
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "MICA_joint_AF3",
+    "stage": "docked",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "B": {
+        "length": 17,
+        "geometry": {
+          "count": 16,
+          "rmsd_A": 1.611,
+          "pairs": [
+            {
+              "ref": "T29",
+              "pred": "T1",
+              "distance_A": 1.297
+            },
+            {
+              "ref": "V30",
+              "pred": "V2",
+              "distance_A": 0.99
+            },
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 1.681
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 1.968
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 1.913
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 1.522
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 2.024
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 1.748
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.831
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 1.534
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 1.55
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 0.993
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 1.857
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 1.153
+            },
+            {
+              "ref": "P44",
+              "pred": "R15",
+              "distance_A": 1.965
+            },
+            {
+              "ref": "K45",
+              "pred": "K17",
+              "distance_A": 1.994
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 16,
+          "rmsd_A": 1.641,
+          "pairs": [
+            {
+              "ref": "T29",
+              "pred": "T1",
+              "distance_A": 1.297
+            },
+            {
+              "ref": "V30",
+              "pred": "V2",
+              "distance_A": 0.99
+            },
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 1.681
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 1.968
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 1.913
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 1.522
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 2.024
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 1.748
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.831
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 1.534
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 1.55
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 0.993
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 1.857
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 1.153
+            },
+            {
+              "ref": "R43",
+              "pred": "R15",
+              "distance_A": 2.324
+            },
+            {
+              "ref": "K45",
+              "pred": "K17",
+              "distance_A": 1.994
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "MICA_joint_AF3",
+    "stage": "before",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 665,
+        "geometry": {
+          "count": 9,
+          "rmsd_A": 0.846,
+          "pairs": [
+            {
+              "ref": "H34",
+              "pred": "S598",
+              "distance_A": 0.461
+            },
+            {
+              "ref": "N36",
+              "pred": "E599",
+              "distance_A": 0.414
+            },
+            {
+              "ref": "N38",
+              "pred": "T600",
+              "distance_A": 0.178
+            },
+            {
+              "ref": "K39",
+              "pred": "G601",
+              "distance_A": 0.215
+            },
+            {
+              "ref": "I40",
+              "pred": "P602",
+              "distance_A": 1.062
+            },
+            {
+              "ref": "L41",
+              "pred": "L603",
+              "distance_A": 0.363
+            },
+            {
+              "ref": "N42",
+              "pred": "P604",
+              "distance_A": 0.684
+            },
+            {
+              "ref": "P44",
+              "pred": "P605",
+              "distance_A": 1.669
+            },
+            {
+              "ref": "K45",
+              "pred": "E606",
+              "distance_A": 1.214
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 2,
+          "rmsd_A": 1.208,
+          "pairs": [
+            {
+              "ref": "L41",
+              "pred": "L603",
+              "distance_A": 0.363
+            },
+            {
+              "ref": "P44",
+              "pred": "P605",
+              "distance_A": 1.669
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "method": "MICA_joint_AF3",
+    "stage": "after",
+    "reference_peptide_length": 17,
+    "cutoff_A": 3,
+    "chains": {
+      "A": {
+        "length": 665,
+        "geometry": {
+          "count": 9,
+          "rmsd_A": 1.783,
+          "pairs": [
+            {
+              "ref": "E35",
+              "pred": "G597",
+              "distance_A": 1.43
+            },
+            {
+              "ref": "N36",
+              "pred": "E599",
+              "distance_A": 1.654
+            },
+            {
+              "ref": "N38",
+              "pred": "T600",
+              "distance_A": 1.446
+            },
+            {
+              "ref": "K39",
+              "pred": "G601",
+              "distance_A": 2.07
+            },
+            {
+              "ref": "I40",
+              "pred": "P602",
+              "distance_A": 1.903
+            },
+            {
+              "ref": "L41",
+              "pred": "L603",
+              "distance_A": 1.996
+            },
+            {
+              "ref": "N42",
+              "pred": "P604",
+              "distance_A": 2.049
+            },
+            {
+              "ref": "P44",
+              "pred": "P605",
+              "distance_A": 1.176
+            },
+            {
+              "ref": "K45",
+              "pred": "E606",
+              "distance_A": 2.069
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 2,
+          "rmsd_A": 1.638,
+          "pairs": [
+            {
+              "ref": "L41",
+              "pred": "L603",
+              "distance_A": 1.996
+            },
+            {
+              "ref": "P44",
+              "pred": "P605",
+              "distance_A": 1.176
+            }
+          ]
+        }
+      }
+    }
+  }
+]

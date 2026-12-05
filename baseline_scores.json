@@ -1,0 +1,374 @@
+[
+  {
+    "method": "MICA",
+    "stage": "before",
+    "reference_CA": 204,
+    "query_CA_USalign": 195,
+    "aligned_CA": 186,
+    "TM_ref": 0.8943,
+    "RMSD_aligned_A": 0.98,
+    "aligned_seq_identity": 0.989,
+    "Phenix_close_CA": 184,
+    "CC_mask": 0.5738,
+    "chains": {
+      "A": {
+        "length": 195,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 182
+      }
+    },
+    "sample": "9UBC",
+    "peptide_reference_CA": 15,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "MICA",
+    "stage": "after",
+    "reference_CA": 204,
+    "query_CA_USalign": 195,
+    "aligned_CA": 186,
+    "TM_ref": 0.8986,
+    "RMSD_aligned_A": 0.92,
+    "aligned_seq_identity": 1.0,
+    "Phenix_close_CA": 183,
+    "CC_mask": 0.8274,
+    "chains": {
+      "A": {
+        "length": 195,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 184
+      }
+    },
+    "sample": "9UBC",
+    "peptide_reference_CA": 15,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "reference_CA": 204,
+    "query_CA_USalign": 191,
+    "aligned_CA": 183,
+    "TM_ref": 0.8795,
+    "RMSD_aligned_A": 1.03,
+    "aligned_seq_identity": 0.995,
+    "Phenix_close_CA": 181,
+    "CC_mask": 0.5671,
+    "chains": {
+      "A": {
+        "length": 191,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 181
+      }
+    },
+    "sample": "9UBC",
+    "peptide_reference_CA": 15,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "reference_CA": 204,
+    "query_CA_USalign": 191,
+    "aligned_CA": 183,
+    "TM_ref": 0.8804,
+    "RMSD_aligned_A": 1.05,
+    "aligned_seq_identity": 1.0,
+    "Phenix_close_CA": 181,
+    "CC_mask": 0.8044,
+    "chains": {
+      "A": {
+        "length": 191,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 181
+      }
+    },
+    "sample": "9UBC",
+    "peptide_reference_CA": 15,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "ModelAngelo",
+    "stage": "before",
+    "reference_CA": 204,
+    "query_CA_USalign": 519,
+    "aligned_CA": 182,
+    "TM_ref": 0.8643,
+    "RMSD_aligned_A": 1.57,
+    "aligned_seq_identity": 0.951,
+    "Phenix_close_CA": 176,
+    "CC_mask": 0.7711,
+    "chains": {
+      "Ba": {
+        "length": 178,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 169
+      },
+      "Bb": {
+        "length": 116,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Bc": {
+        "length": 106,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Bd": {
+        "length": 92,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Be": {
+        "length": 27,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      }
+    },
+    "sample": "9UBC",
+    "peptide_reference_CA": 15,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "ModelAngelo",
+    "stage": "after",
+    "reference_CA": 204,
+    "query_CA_USalign": 519,
+    "aligned_CA": 182,
+    "TM_ref": 0.8669,
+    "RMSD_aligned_A": 1.52,
+    "aligned_seq_identity": 0.951,
+    "Phenix_close_CA": 176,
+    "CC_mask": 0.8551,
+    "chains": {
+      "Ba": {
+        "length": 178,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 170
+      },
+      "Bb": {
+        "length": 116,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Bc": {
+        "length": 106,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Bd": {
+        "length": 92,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Be": {
+        "length": 27,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      }
+    },
+    "sample": "9UBC",
+    "peptide_reference_CA": 15,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "MICA",
+    "stage": "before",
+    "reference_CA": 662,
+    "query_CA_USalign": 623,
+    "aligned_CA": 611,
+    "TM_ref": 0.8969,
+    "RMSD_aligned_A": 1.84,
+    "aligned_seq_identity": 1.0,
+    "Phenix_close_CA": 586,
+    "CC_mask": 0.5091,
+    "chains": {
+      "A": {
+        "length": 623,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 568
+      }
+    },
+    "sample": "9WFO",
+    "peptide_reference_CA": 17,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "MICA",
+    "stage": "after",
+    "reference_CA": 662,
+    "query_CA_USalign": 623,
+    "aligned_CA": 610,
+    "TM_ref": 0.8951,
+    "RMSD_aligned_A": 1.76,
+    "aligned_seq_identity": 1.0,
+    "Phenix_close_CA": 576,
+    "CC_mask": 0.7133,
+    "chains": {
+      "A": {
+        "length": 623,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 565
+      }
+    },
+    "sample": "9WFO",
+    "peptide_reference_CA": 17,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 0
+  },
+  {
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "reference_CA": 662,
+    "query_CA_USalign": 629,
+    "aligned_CA": 613,
+    "TM_ref": 0.9039,
+    "RMSD_aligned_A": 1.51,
+    "aligned_seq_identity": 0.958,
+    "Phenix_close_CA": 596,
+    "CC_mask": 0.4907,
+    "chains": {
+      "A": {
+        "length": 629,
+        "peptide_spatial": 4,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 556
+      }
+    },
+    "sample": "9WFO",
+    "peptide_reference_CA": 17,
+    "best_peptide_spatial_and_identity": 0,
+    "best_peptide_spatial": 4
+  },
+  {
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "reference_CA": 662,
+    "query_CA_USalign": 629,
+    "aligned_CA": 613,
+    "TM_ref": 0.9032,
+    "RMSD_aligned_A": 1.54,
+    "aligned_seq_identity": 0.961,
+    "Phenix_close_CA": 598,
+    "CC_mask": 0.7017,
+    "chains": {
+      "A": {
+        "length": 629,
+        "peptide_spatial": 4,
+        "peptide_spatial_and_identity": 1,
+        "enzyme_spatial_and_identity": 558
+      }
+    },
+    "sample": "9WFO",
+    "peptide_reference_CA": 17,
+    "best_peptide_spatial_and_identity": 1,
+    "best_peptide_spatial": 4
+  },
+  {
+    "method": "ModelAngelo",
+    "stage": "before",
+    "reference_CA": 662,
+    "query_CA_USalign": 507,
+    "aligned_CA": 457,
+    "TM_ref": 0.6854,
+    "RMSD_aligned_A": 0.8,
+    "aligned_seq_identity": 0.987,
+    "Phenix_close_CA": 499,
+    "CC_mask": 0.6594,
+    "chains": {
+      "Aa": {
+        "length": 447,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 436
+      },
+      "Ab": {
+        "length": 43,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 39
+      },
+      "Ba": {
+        "length": 13,
+        "peptide_spatial": 12,
+        "peptide_spatial_and_identity": 12,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Bb": {
+        "length": 4,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      }
+    },
+    "sample": "9WFO",
+    "peptide_reference_CA": 17,
+    "best_peptide_spatial_and_identity": 12,
+    "best_peptide_spatial": 12
+  },
+  {
+    "method": "ModelAngelo",
+    "stage": "after",
+    "reference_CA": 662,
+    "query_CA_USalign": 507,
+    "aligned_CA": 457,
+    "TM_ref": 0.6864,
+    "RMSD_aligned_A": 0.72,
+    "aligned_seq_identity": 0.987,
+    "Phenix_close_CA": 500,
+    "CC_mask": 0.7913,
+    "chains": {
+      "Aa": {
+        "length": 447,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 434
+      },
+      "Ab": {
+        "length": 43,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 40
+      },
+      "Ba": {
+        "length": 13,
+        "peptide_spatial": 13,
+        "peptide_spatial_and_identity": 13,
+        "enzyme_spatial_and_identity": 0
+      },
+      "Bb": {
+        "length": 4,
+        "peptide_spatial": 0,
+        "peptide_spatial_and_identity": 0,
+        "enzyme_spatial_and_identity": 0
+      }
+    },
+    "sample": "9WFO",
+    "peptide_reference_CA": 17,
+    "best_peptide_spatial_and_identity": 13,
+    "best_peptide_spatial": 13
+  }
+]
