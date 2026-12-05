@@ -1,0 +1,416 @@
+[
+  {
+    "sample": "9UBC",
+    "stage": "raw",
+    "total_CA": 787,
+    "chains": 51,
+    "best_hits": 1,
+    "denominator": 15,
+    "matched_chains": {
+      "B": {
+        "length": 10,
+        "geometry": {
+          "count": 3,
+          "rmsd_A": 1.618,
+          "pairs": [
+            {
+              "ref": "D9",
+              "pred": "S4",
+              "distance_A": 1.603
+            },
+            {
+              "ref": "R12",
+              "pred": "D7",
+              "distance_A": 1.696
+            },
+            {
+              "ref": "Y14",
+              "pred": "R10",
+              "distance_A": 1.553
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 1,
+          "rmsd_A": 2.89,
+          "pairs": [
+            {
+              "ref": "K10",
+              "pred": "K2",
+              "distance_A": 2.89
+            }
+          ]
+        }
+      },
+      "U": {
+        "length": 6,
+        "geometry": {
+          "count": 3,
+          "rmsd_A": 1.976,
+          "pairs": [
+            {
+              "ref": "G1",
+              "pred": "R2",
+              "distance_A": 0.973
+            },
+            {
+              "ref": "E8",
+              "pred": "K3",
+              "distance_A": 2.761
+            },
+            {
+              "ref": "R12",
+              "pred": "R5",
+              "distance_A": 1.773
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 1,
+          "rmsd_A": 1.773,
+          "pairs": [
+            {
+              "ref": "R12",
+              "pred": "R5",
+              "distance_A": 1.773
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "sample": "9UBC",
+    "stage": "final",
+    "total_CA": 604,
+    "chains": 6,
+    "best_hits": 0,
+    "denominator": 15,
+    "matched_chains": {}
+  },
+  {
+    "sample": "9WFO",
+    "stage": "raw",
+    "total_CA": 1102,
+    "chains": 183,
+    "best_hits": 13,
+    "denominator": 17,
+    "matched_chains": {
+      "L": {
+        "length": 20,
+        "geometry": {
+          "count": 16,
+          "rmsd_A": 1.287,
+          "pairs": [
+            {
+              "ref": "T29",
+              "pred": "P2",
+              "distance_A": 1.396
+            },
+            {
+              "ref": "V30",
+              "pred": "E3",
+              "distance_A": 0.884
+            },
+            {
+              "ref": "F31",
+              "pred": "F5",
+              "distance_A": 1.563
+            },
+            {
+              "ref": "L32",
+              "pred": "L6",
+              "distance_A": 0.29
+            },
+            {
+              "ref": "D33",
+              "pred": "D7",
+              "distance_A": 0.506
+            },
+            {
+              "ref": "H34",
+              "pred": "H8",
+              "distance_A": 0.5
+            },
+            {
+              "ref": "E35",
+              "pred": "E9",
+              "distance_A": 0.54
+            },
+            {
+              "ref": "N36",
+              "pred": "N10",
+              "distance_A": 0.399
+            },
+            {
+              "ref": "A37",
+              "pred": "A11",
+              "distance_A": 0.494
+            },
+            {
+              "ref": "N38",
+              "pred": "N12",
+              "distance_A": 0.267
+            },
+            {
+              "ref": "K39",
+              "pred": "K13",
+              "distance_A": 0.597
+            },
+            {
+              "ref": "I40",
+              "pred": "I14",
+              "distance_A": 0.941
+            },
+            {
+              "ref": "L41",
+              "pred": "L15",
+              "distance_A": 0.695
+            },
+            {
+              "ref": "N42",
+              "pred": "N16",
+              "distance_A": 2.406
+            },
+            {
+              "ref": "R43",
+              "pred": "R17",
+              "distance_A": 2.963
+            },
+            {
+              "ref": "P44",
+              "pred": "L18",
+              "distance_A": 1.914
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 13,
+          "rmsd_A": 1.243,
+          "pairs": [
+            {
+              "ref": "F31",
+              "pred": "F5",
+              "distance_A": 1.563
+            },
+            {
+              "ref": "L32",
+              "pred": "L6",
+              "distance_A": 0.29
+            },
+            {
+              "ref": "D33",
+              "pred": "D7",
+              "distance_A": 0.506
+            },
+            {
+              "ref": "H34",
+              "pred": "H8",
+              "distance_A": 0.5
+            },
+            {
+              "ref": "E35",
+              "pred": "E9",
+              "distance_A": 0.54
+            },
+            {
+              "ref": "N36",
+              "pred": "N10",
+              "distance_A": 0.399
+            },
+            {
+              "ref": "A37",
+              "pred": "A11",
+              "distance_A": 0.494
+            },
+            {
+              "ref": "N38",
+              "pred": "N12",
+              "distance_A": 0.267
+            },
+            {
+              "ref": "K39",
+              "pred": "K13",
+              "distance_A": 0.597
+            },
+            {
+              "ref": "I40",
+              "pred": "I14",
+              "distance_A": 0.941
+            },
+            {
+              "ref": "L41",
+              "pred": "L15",
+              "distance_A": 0.695
+            },
+            {
+              "ref": "N42",
+              "pred": "N16",
+              "distance_A": 2.406
+            },
+            {
+              "ref": "R43",
+              "pred": "R17",
+              "distance_A": 2.963
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "sample": "9WFO",
+    "stage": "final",
+    "total_CA": 619,
+    "chains": 6,
+    "best_hits": 13,
+    "denominator": 17,
+    "matched_chains": {
+      "Ba": {
+        "length": 14,
+        "geometry": {
+          "count": 13,
+          "rmsd_A": 1.243,
+          "pairs": [
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 1.563
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 0.29
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 0.506
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 0.5
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 0.54
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 0.399
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.494
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 0.267
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 0.597
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 0.941
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 0.695
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 2.406
+            },
+            {
+              "ref": "R43",
+              "pred": "R15",
+              "distance_A": 2.963
+            }
+          ]
+        },
+        "identity_geometry": {
+          "count": 13,
+          "rmsd_A": 1.243,
+          "pairs": [
+            {
+              "ref": "F31",
+              "pred": "F3",
+              "distance_A": 1.563
+            },
+            {
+              "ref": "L32",
+              "pred": "L4",
+              "distance_A": 0.29
+            },
+            {
+              "ref": "D33",
+              "pred": "D5",
+              "distance_A": 0.506
+            },
+            {
+              "ref": "H34",
+              "pred": "H6",
+              "distance_A": 0.5
+            },
+            {
+              "ref": "E35",
+              "pred": "E7",
+              "distance_A": 0.54
+            },
+            {
+              "ref": "N36",
+              "pred": "N8",
+              "distance_A": 0.399
+            },
+            {
+              "ref": "A37",
+              "pred": "A9",
+              "distance_A": 0.494
+            },
+            {
+              "ref": "N38",
+              "pred": "N10",
+              "distance_A": 0.267
+            },
+            {
+              "ref": "K39",
+              "pred": "K11",
+              "distance_A": 0.597
+            },
+            {
+              "ref": "I40",
+              "pred": "I12",
+              "distance_A": 0.941
+            },
+            {
+              "ref": "L41",
+              "pred": "L13",
+              "distance_A": 0.695
+            },
+            {
+              "ref": "N42",
+              "pred": "N14",
+              "distance_A": 2.406
+            },
+            {
+              "ref": "R43",
+              "pred": "R15",
+              "distance_A": 2.963
+            }
+          ]
+        }
+      }
+    }
+  }
+]
