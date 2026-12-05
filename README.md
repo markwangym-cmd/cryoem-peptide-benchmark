@@ -28,6 +28,8 @@ The self-comparison gives 17/17 on reference chain B. Replace the second file wi
 
 ## Test data
 
+Download the exact experimental inputs used in these runs from [Zenodo, version 1.0.0](https://doi.org/10.5281/zenodo.24851678).
+
 | Reference | Full map | Resolution | Resolved enzyme + peptide Cα |
 | --- | --- | --- | --- |
 | [9UBC](https://www.rcsb.org/structure/9UBC) | [EMD-64004](https://www.ebi.ac.uk/emdb/EMD-64004) | 3.43 Å | 189 + 15 |
