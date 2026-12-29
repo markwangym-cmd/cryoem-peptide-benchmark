@@ -1,0 +1,7 @@
+method_a,method_b,n_maps,a_wins,b_wins,ties,median_delta_a_minus_b,p_two_sided,p_holm
+MICA,EModelX(+AF),2,1,1,0,0.00505,1.0,1.0
+MICA,ModelAngelo,2,2,0,0,0.1202,0.5,1.0
+MICA,CryoAtom,2,2,0,0,0.1915,0.5,1.0
+EModelX(+AF),ModelAngelo,2,2,0,0,0.11515,0.5,1.0
+EModelX(+AF),CryoAtom,2,1,1,0,0.18645,1.0,1.0
+ModelAngelo,CryoAtom,2,1,1,0,0.0713,1.0,1.0

@@ -1,0 +1,11 @@
+{
+  "em_entries": 31047,
+  "represented_entries": 31047,
+  "entries_with_proteins": 30825,
+  "protein_chain_records": 415997,
+  "unique_protein_sequences": 44057,
+  "missing_ids": [],
+  "id_file_sha256": "2ea0188f0c4d072e30fbb66ad9950867e97172918f8a5b14710829be710ebcad",
+  "seqres_gz_sha256": "f14a5b1c8f2b25fe50e91750373714b9492bba5ac02da92aeaaf93a21ce74d66",
+  "target_fasta_sha256": "9491b2fbf89ab70c1f668dfe47aaa516a789e907bf96bb0f942d42c0999e6bf6"
+}

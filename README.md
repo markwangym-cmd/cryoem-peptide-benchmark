@@ -1,5 +1,7 @@
 # Short-peptide recovery from full cryo-EM maps
 
+The [Expanded five-method benchmark](expanded/README.md) reports the 15-map comparison, paired statistical tests and experimental dataset.
+
 A two-case full-map benchmark of MICA, EModelX(+AF), ModelAngelo and the CryoAtom paper release. The deposited experimental coordinates serve as references. Both cases were released in 2026. After refinement at the 3 Å threshold, ModelAngelo recovered 13 consecutive factor IX propeptide residues on its own chain in 9WFO. CryoAtom recovered 12 consecutive residues on a 14-residue chain. Its Arg43 distance increased from 2.96 to 3.11 Å during refinement. All four methods scored 0/15 on the 9UBC lasso peptide.
 
 ## Reproduce the reported peptide counts

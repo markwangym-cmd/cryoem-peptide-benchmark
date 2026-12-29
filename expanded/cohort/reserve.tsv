@@ -1,0 +1,2 @@
+pdb	emd_ids	pdb_release	resolution_A	modeled_residues	source	entities	title	emdb_release	map_dims	map_kbytes	contour	map_url	cif_url	fasta_url
+32PZ	EMD-59064	2026-08-19	2.83	627	Saccharomyces cerevisiae	32PZ_2,32PZ_1	Cryo-EM structure of Saccharomyces cerevisiae Erv14-Qdr2 complex in detergent	2026-08-19	300x300x300	108001	0.45	https://files.wwpdb.org/pub/emdb/structures/EMD-59064/map/emd_59064.map.gz	https://files.rcsb.org/download/32PZ.cif	https://www.rcsb.org/fasta/entry/32PZ/display

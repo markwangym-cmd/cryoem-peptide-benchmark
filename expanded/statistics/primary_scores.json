@@ -1,0 +1,1352 @@
+[
+  {
+    "sample": "9Y6N",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.989,
+    "RMSD_aligned_A": 1.0,
+    "aligned_CA": 732,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9894,
+    "RMSD_aligned_A": 0.97,
+    "aligned_CA": 732,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9746,
+    "RMSD_aligned_A": 1.1,
+    "aligned_CA": 723,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9748,
+    "RMSD_aligned_A": 1.1,
+    "aligned_CA": 723,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.9666,
+    "RMSD_aligned_A": 0.97,
+    "aligned_CA": 715,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.9672,
+    "RMSD_aligned_A": 0.92,
+    "aligned_CA": 715,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.6932,
+    "RMSD_aligned_A": 0.81,
+    "aligned_CA": 512,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.6933,
+    "RMSD_aligned_A": 0.8,
+    "aligned_CA": 512,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9977,
+    "RMSD_aligned_A": 0.45,
+    "aligned_CA": 735,
+    "reference_CA": 735
+  },
+  {
+    "sample": "9Y6N",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.998,
+    "RMSD_aligned_A": 0.42,
+    "aligned_CA": 735,
+    "reference_CA": 735
+  },
+  {
+    "sample": "23BT",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9991,
+    "RMSD_aligned_A": 0.33,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.999,
+    "RMSD_aligned_A": 0.34,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9985,
+    "RMSD_aligned_A": 0.43,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.999,
+    "RMSD_aligned_A": 0.35,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.9996,
+    "RMSD_aligned_A": 0.22,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.9998,
+    "RMSD_aligned_A": 0.17,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.9769,
+    "RMSD_aligned_A": 0.18,
+    "aligned_CA": 1114,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.977,
+    "RMSD_aligned_A": 0.14,
+    "aligned_CA": 1114,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9995,
+    "RMSD_aligned_A": 0.25,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "23BT",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9998,
+    "RMSD_aligned_A": 0.16,
+    "aligned_CA": 1140,
+    "reference_CA": 1140
+  },
+  {
+    "sample": "9XS0",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.915,
+    "RMSD_aligned_A": 1.91,
+    "aligned_CA": 519,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9153,
+    "RMSD_aligned_A": 1.89,
+    "aligned_CA": 519,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.838,
+    "RMSD_aligned_A": 2.39,
+    "aligned_CA": 483,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.8392,
+    "RMSD_aligned_A": 2.4,
+    "aligned_CA": 483,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.3225,
+    "RMSD_aligned_A": 0.91,
+    "aligned_CA": 178,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.3229,
+    "RMSD_aligned_A": 0.84,
+    "aligned_CA": 178,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.3526,
+    "RMSD_aligned_A": 0.96,
+    "aligned_CA": 195,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.3532,
+    "RMSD_aligned_A": 0.89,
+    "aligned_CA": 195,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9844,
+    "RMSD_aligned_A": 1.07,
+    "aligned_CA": 545,
+    "reference_CA": 546
+  },
+  {
+    "sample": "9XS0",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.983,
+    "RMSD_aligned_A": 1.11,
+    "aligned_CA": 545,
+    "reference_CA": 546
+  },
+  {
+    "sample": "28KR",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9604,
+    "RMSD_aligned_A": 1.92,
+    "aligned_CA": 619,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9657,
+    "RMSD_aligned_A": 1.78,
+    "aligned_CA": 619,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.8921,
+    "RMSD_aligned_A": 2.78,
+    "aligned_CA": 595,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9016,
+    "RMSD_aligned_A": 2.72,
+    "aligned_CA": 599,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.1476,
+    "RMSD_aligned_A": 1.14,
+    "aligned_CA": 93,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.1476,
+    "RMSD_aligned_A": 1.13,
+    "aligned_CA": 93,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.4001,
+    "RMSD_aligned_A": 1.68,
+    "aligned_CA": 255,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.4007,
+    "RMSD_aligned_A": 1.63,
+    "aligned_CA": 255,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9784,
+    "RMSD_aligned_A": 1.38,
+    "aligned_CA": 620,
+    "reference_CA": 620
+  },
+  {
+    "sample": "28KR",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9811,
+    "RMSD_aligned_A": 1.29,
+    "aligned_CA": 620,
+    "reference_CA": 620
+  },
+  {
+    "sample": "25JN",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9987,
+    "RMSD_aligned_A": 0.43,
+    "aligned_CA": 1328,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.998,
+    "RMSD_aligned_A": 0.53,
+    "aligned_CA": 1328,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9985,
+    "RMSD_aligned_A": 0.45,
+    "aligned_CA": 1328,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.998,
+    "RMSD_aligned_A": 0.53,
+    "aligned_CA": 1328,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.894,
+    "RMSD_aligned_A": 0.3,
+    "aligned_CA": 1188,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.8939,
+    "RMSD_aligned_A": 0.33,
+    "aligned_CA": 1188,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.8211,
+    "RMSD_aligned_A": 0.94,
+    "aligned_CA": 1094,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.8209,
+    "RMSD_aligned_A": 0.95,
+    "aligned_CA": 1094,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9989,
+    "RMSD_aligned_A": 0.39,
+    "aligned_CA": 1328,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "25JN",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9982,
+    "RMSD_aligned_A": 0.51,
+    "aligned_CA": 1328,
+    "reference_CA": 1328
+  },
+  {
+    "sample": "26QF",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9854,
+    "RMSD_aligned_A": 0.95,
+    "aligned_CA": 378,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9839,
+    "RMSD_aligned_A": 1.0,
+    "aligned_CA": 378,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9764,
+    "RMSD_aligned_A": 1.2,
+    "aligned_CA": 377,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9747,
+    "RMSD_aligned_A": 1.2,
+    "aligned_CA": 377,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.9239,
+    "RMSD_aligned_A": 0.82,
+    "aligned_CA": 353,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.9252,
+    "RMSD_aligned_A": 0.78,
+    "aligned_CA": 353,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.9476,
+    "RMSD_aligned_A": 0.9,
+    "aligned_CA": 363,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.9497,
+    "RMSD_aligned_A": 0.83,
+    "aligned_CA": 363,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9905,
+    "RMSD_aligned_A": 0.78,
+    "aligned_CA": 378,
+    "reference_CA": 378
+  },
+  {
+    "sample": "26QF",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9908,
+    "RMSD_aligned_A": 0.77,
+    "aligned_CA": 378,
+    "reference_CA": 378
+  },
+  {
+    "sample": "9V3T",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9716,
+    "RMSD_aligned_A": 1.29,
+    "aligned_CA": 422,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9715,
+    "RMSD_aligned_A": 1.28,
+    "aligned_CA": 422,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9763,
+    "RMSD_aligned_A": 1.17,
+    "aligned_CA": 423,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.979,
+    "RMSD_aligned_A": 1.09,
+    "aligned_CA": 423,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.3833,
+    "RMSD_aligned_A": 0.97,
+    "aligned_CA": 165,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.3838,
+    "RMSD_aligned_A": 0.94,
+    "aligned_CA": 165,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.9568,
+    "RMSD_aligned_A": 1.13,
+    "aligned_CA": 413,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.958,
+    "RMSD_aligned_A": 1.09,
+    "aligned_CA": 413,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9894,
+    "RMSD_aligned_A": 0.8,
+    "aligned_CA": 424,
+    "reference_CA": 424
+  },
+  {
+    "sample": "9V3T",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9882,
+    "RMSD_aligned_A": 0.84,
+    "aligned_CA": 424,
+    "reference_CA": 424
+  },
+  {
+    "sample": "22XP",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.5423,
+    "RMSD_aligned_A": 2.2,
+    "aligned_CA": 302,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.5417,
+    "RMSD_aligned_A": 2.22,
+    "aligned_CA": 302,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.6594,
+    "RMSD_aligned_A": 3.68,
+    "aligned_CA": 390,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.6564,
+    "RMSD_aligned_A": 3.8,
+    "aligned_CA": 392,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.3856,
+    "RMSD_aligned_A": 0.36,
+    "aligned_CA": 204,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.3856,
+    "RMSD_aligned_A": 0.37,
+    "aligned_CA": 204,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.6277,
+    "RMSD_aligned_A": 1.89,
+    "aligned_CA": 342,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.6273,
+    "RMSD_aligned_A": 1.73,
+    "aligned_CA": 341,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9795,
+    "RMSD_aligned_A": 1.23,
+    "aligned_CA": 528,
+    "reference_CA": 528
+  },
+  {
+    "sample": "22XP",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9833,
+    "RMSD_aligned_A": 1.11,
+    "aligned_CA": 528,
+    "reference_CA": 528
+  },
+  {
+    "sample": "29KM",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.7036,
+    "RMSD_aligned_A": 2.93,
+    "aligned_CA": 660,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.7034,
+    "RMSD_aligned_A": 2.93,
+    "aligned_CA": 660,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.711,
+    "RMSD_aligned_A": 2.69,
+    "aligned_CA": 665,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.7113,
+    "RMSD_aligned_A": 2.66,
+    "aligned_CA": 665,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.8707,
+    "RMSD_aligned_A": 0.5,
+    "aligned_CA": 782,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.8708,
+    "RMSD_aligned_A": 0.49,
+    "aligned_CA": 782,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.8005,
+    "RMSD_aligned_A": 0.66,
+    "aligned_CA": 720,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.8002,
+    "RMSD_aligned_A": 0.69,
+    "aligned_CA": 720,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9981,
+    "RMSD_aligned_A": 0.44,
+    "aligned_CA": 896,
+    "reference_CA": 896
+  },
+  {
+    "sample": "29KM",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9974,
+    "RMSD_aligned_A": 0.52,
+    "aligned_CA": 896,
+    "reference_CA": 896
+  },
+  {
+    "sample": "9XXE",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.6064,
+    "RMSD_aligned_A": 1.85,
+    "aligned_CA": 691,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.6069,
+    "RMSD_aligned_A": 1.83,
+    "aligned_CA": 691,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.6774,
+    "RMSD_aligned_A": 3.47,
+    "aligned_CA": 799,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.6783,
+    "RMSD_aligned_A": 3.41,
+    "aligned_CA": 799,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.6423,
+    "RMSD_aligned_A": 0.62,
+    "aligned_CA": 719,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.6425,
+    "RMSD_aligned_A": 0.59,
+    "aligned_CA": 719,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.7195,
+    "RMSD_aligned_A": 1.31,
+    "aligned_CA": 812,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.7197,
+    "RMSD_aligned_A": 1.31,
+    "aligned_CA": 812,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9936,
+    "RMSD_aligned_A": 0.94,
+    "aligned_CA": 1116,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "9XXE",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9942,
+    "RMSD_aligned_A": 0.9,
+    "aligned_CA": 1116,
+    "reference_CA": 1116
+  },
+  {
+    "sample": "40CV",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9922,
+    "RMSD_aligned_A": 0.89,
+    "aligned_CA": 1400,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9921,
+    "RMSD_aligned_A": 0.88,
+    "aligned_CA": 1400,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9919,
+    "RMSD_aligned_A": 0.95,
+    "aligned_CA": 1401,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9917,
+    "RMSD_aligned_A": 0.97,
+    "aligned_CA": 1401,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.8191,
+    "RMSD_aligned_A": 0.71,
+    "aligned_CA": 1154,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.8193,
+    "RMSD_aligned_A": 0.69,
+    "aligned_CA": 1154,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.536,
+    "RMSD_aligned_A": 1.18,
+    "aligned_CA": 758,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.5358,
+    "RMSD_aligned_A": 1.21,
+    "aligned_CA": 758,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9981,
+    "RMSD_aligned_A": 0.53,
+    "aligned_CA": 1404,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "40CV",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9982,
+    "RMSD_aligned_A": 0.51,
+    "aligned_CA": 1404,
+    "reference_CA": 1404
+  },
+  {
+    "sample": "9SDH",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9083,
+    "RMSD_aligned_A": 1.73,
+    "aligned_CA": 784,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.909,
+    "RMSD_aligned_A": 1.69,
+    "aligned_CA": 784,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9069,
+    "RMSD_aligned_A": 1.51,
+    "aligned_CA": 779,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9072,
+    "RMSD_aligned_A": 1.37,
+    "aligned_CA": 778,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.7726,
+    "RMSD_aligned_A": 0.62,
+    "aligned_CA": 656,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.7729,
+    "RMSD_aligned_A": 0.57,
+    "aligned_CA": 656,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.56,
+    "RMSD_aligned_A": 0.93,
+    "aligned_CA": 477,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.5601,
+    "RMSD_aligned_A": 0.91,
+    "aligned_CA": 477,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9867,
+    "RMSD_aligned_A": 1.35,
+    "aligned_CA": 846,
+    "reference_CA": 846
+  },
+  {
+    "sample": "9SDH",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9869,
+    "RMSD_aligned_A": 1.34,
+    "aligned_CA": 846,
+    "reference_CA": 846
+  },
+  {
+    "sample": "21LJ",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9928,
+    "RMSD_aligned_A": 0.62,
+    "aligned_CA": 389,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9935,
+    "RMSD_aligned_A": 0.59,
+    "aligned_CA": 389,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9894,
+    "RMSD_aligned_A": 0.66,
+    "aligned_CA": 388,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9876,
+    "RMSD_aligned_A": 0.74,
+    "aligned_CA": 388,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.9455,
+    "RMSD_aligned_A": 0.42,
+    "aligned_CA": 369,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.945,
+    "RMSD_aligned_A": 0.44,
+    "aligned_CA": 369,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.954,
+    "RMSD_aligned_A": 0.56,
+    "aligned_CA": 373,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.9532,
+    "RMSD_aligned_A": 0.6,
+    "aligned_CA": 373,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9959,
+    "RMSD_aligned_A": 0.47,
+    "aligned_CA": 389,
+    "reference_CA": 389
+  },
+  {
+    "sample": "21LJ",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9946,
+    "RMSD_aligned_A": 0.53,
+    "aligned_CA": 389,
+    "reference_CA": 389
+  },
+  {
+    "sample": "9JBT",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9554,
+    "RMSD_aligned_A": 1.53,
+    "aligned_CA": 401,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.948,
+    "RMSD_aligned_A": 1.55,
+    "aligned_CA": 400,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.8063,
+    "RMSD_aligned_A": 3.09,
+    "aligned_CA": 367,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.8012,
+    "RMSD_aligned_A": 3.3,
+    "aligned_CA": 368,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.342,
+    "RMSD_aligned_A": 0.67,
+    "aligned_CA": 141,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.3422,
+    "RMSD_aligned_A": 0.64,
+    "aligned_CA": 141,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.4876,
+    "RMSD_aligned_A": 1.17,
+    "aligned_CA": 203,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.4881,
+    "RMSD_aligned_A": 1.15,
+    "aligned_CA": 203,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9914,
+    "RMSD_aligned_A": 0.7,
+    "aligned_CA": 409,
+    "reference_CA": 409
+  },
+  {
+    "sample": "9JBT",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9901,
+    "RMSD_aligned_A": 0.76,
+    "aligned_CA": 409,
+    "reference_CA": 409
+  },
+  {
+    "sample": "32PZ",
+    "method": "MICA",
+    "stage": "before",
+    "TM_ref": 0.9878,
+    "RMSD_aligned_A": 0.59,
+    "aligned_CA": 622,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "MICA",
+    "stage": "after",
+    "TM_ref": 0.9881,
+    "RMSD_aligned_A": 0.58,
+    "aligned_CA": 622,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "EModelX(+AF)",
+    "stage": "before",
+    "TM_ref": 0.9864,
+    "RMSD_aligned_A": 0.8,
+    "aligned_CA": 623,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "EModelX(+AF)",
+    "stage": "after",
+    "TM_ref": 0.9879,
+    "RMSD_aligned_A": 0.71,
+    "aligned_CA": 623,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "ModelAngelo",
+    "stage": "before",
+    "TM_ref": 0.9597,
+    "RMSD_aligned_A": 0.41,
+    "aligned_CA": 603,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "ModelAngelo",
+    "stage": "after",
+    "TM_ref": 0.9597,
+    "RMSD_aligned_A": 0.41,
+    "aligned_CA": 603,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "CryoAtom",
+    "stage": "before",
+    "TM_ref": 0.7488,
+    "RMSD_aligned_A": 0.69,
+    "aligned_CA": 472,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "CryoAtom",
+    "stage": "after",
+    "TM_ref": 0.749,
+    "RMSD_aligned_A": 0.68,
+    "aligned_CA": 472,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "CryoZeta",
+    "stage": "before",
+    "TM_ref": 0.9961,
+    "RMSD_aligned_A": 0.59,
+    "aligned_CA": 627,
+    "reference_CA": 627
+  },
+  {
+    "sample": "32PZ",
+    "method": "CryoZeta",
+    "stage": "after",
+    "TM_ref": 0.9962,
+    "RMSD_aligned_A": 0.57,
+    "aligned_CA": 627,
+    "reference_CA": 627
+  }
+]

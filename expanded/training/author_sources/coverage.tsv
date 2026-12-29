@@ -1,0 +1,5 @@
+method	unique_author_pdb	in_frozen_archive	outside_archive	pdb_with_protein_seq	unique_subject_sequences	panel_entities	panel_entities_above_threshold	no_sequence
+MICA	550	550	0	550	726	18	0	
+EModelX	1529	1528	1	1529	3404	18	0	
+CryoAtom	5731	5714	17	5731	13693	18	0	
+ModelAngelo	3922	3910	12	3922	10040	18	0	

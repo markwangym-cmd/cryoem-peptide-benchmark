@@ -1,0 +1,96 @@
+reference	query	subject	identities	columns	identity_pct	evalue
+historical	9Y6N_1					
+historical	23BT_1	8kgf_A	47	217	21.6590	1.077E-03
+historical	9XS0_1	7nqk_A	66	251	26.2948	1.539E-13
+historical	28KR_1	8atd_C	67	269	24.9071	6.255E-10
+historical	25JN_1					
+historical	26QF_1					
+historical	9V3T_1					
+historical	22XP_1	9pv5_C	31	121	25.6198	2.976E-04
+historical	29KM_1					
+historical	9XXE_4	5x8p_v	27	93	29.0323	2.992E-03
+historical	9XXE_3					
+historical	9XXE_2					
+historical	9XXE_1					
+historical	40CV_1	8dme_A	115	392	29.3367	2.488E-32
+historical	9SDH_1					
+historical	21LJ_1					
+historical	9JBT_1					
+historical	32PZ_2	8tgg_A	50	180	27.7778	6.644E-03
+historical	32PZ_1	7ldd_E	45	153	29.4118	2.645E-13
+MICA	9Y6N_1					
+MICA	23BT_1					
+MICA	9XS0_1					
+MICA	28KR_1	8atd_C	67	269	24.9071	1.267E-11
+MICA	25JN_1					
+MICA	26QF_1					
+MICA	9V3T_1					
+MICA	22XP_1					
+MICA	29KM_1					
+MICA	9XXE_4					
+MICA	9XXE_3					
+MICA	9XXE_2					
+MICA	9XXE_1					
+MICA	40CV_1					
+MICA	9SDH_1					
+MICA	21LJ_1					
+MICA	9JBT_1					
+MICA	32PZ_2					
+MICA	32PZ_1	7ocf_G	45	153	29.4118	5.361E-15
+EModelX	9Y6N_1					
+EModelX	23BT_1					
+EModelX	9XS0_1					
+EModelX	28KR_1					
+EModelX	25JN_1					
+EModelX	26QF_1					
+EModelX	9V3T_1					
+EModelX	22XP_1					
+EModelX	29KM_1					
+EModelX	9XXE_4					
+EModelX	9XXE_3					
+EModelX	9XXE_2					
+EModelX	9XXE_1					
+EModelX	40CV_1					
+EModelX	9SDH_1					
+EModelX	21LJ_1					
+EModelX	9JBT_1					
+EModelX	32PZ_2					
+EModelX	32PZ_1	6peq_E	43	158	27.2152	4.295E-12
+CryoAtom	9Y6N_1					
+CryoAtom	23BT_1					
+CryoAtom	9XS0_1	7nqk_A	66	251	26.2948	4.289E-14
+CryoAtom	28KR_1	7ly4_E	123	539	22.8200	9.662E-14
+CryoAtom	25JN_1					
+CryoAtom	26QF_1					
+CryoAtom	9V3T_1					
+CryoAtom	22XP_1					
+CryoAtom	29KM_1					
+CryoAtom	9XXE_4	5x8p_v	27	93	29.0323	8.338E-04
+CryoAtom	9XXE_3					
+CryoAtom	9XXE_2					
+CryoAtom	9XXE_1					
+CryoAtom	40CV_1					
+CryoAtom	9SDH_1					
+CryoAtom	21LJ_1					
+CryoAtom	9JBT_1					
+CryoAtom	32PZ_2					
+CryoAtom	32PZ_1	7ldd_E	45	153	29.4118	7.373E-14
+ModelAngelo	9Y6N_1					
+ModelAngelo	23BT_1					
+ModelAngelo	9XS0_1	7nqk_A	66	251	26.2948	3.179E-14
+ModelAngelo	28KR_1	7emy_A	76	339	22.4189	1.115E-05
+ModelAngelo	25JN_1					
+ModelAngelo	26QF_1					
+ModelAngelo	9V3T_1					
+ModelAngelo	22XP_1					
+ModelAngelo	29KM_1					
+ModelAngelo	9XXE_4	5x8r_v	27	93	29.0323	6.180E-04
+ModelAngelo	9XXE_3					
+ModelAngelo	9XXE_2					
+ModelAngelo	9XXE_1					
+ModelAngelo	40CV_1					
+ModelAngelo	9SDH_1					
+ModelAngelo	21LJ_1					
+ModelAngelo	9JBT_1					
+ModelAngelo	32PZ_2					
+ModelAngelo	32PZ_1	7oca_G	45	153	29.4118	5.465E-14

@@ -1,0 +1,403 @@
+[
+  {
+    "pdb": "9Y6N",
+    "entity": "9Y6N_1",
+    "query_length": 272,
+    "uniprot_ids": [
+      "A2A699"
+    ],
+    "acc": "A2A699",
+    "url": "https://models.rcsb.org/AF_AFA2A699F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9522058823529411,
+    "identity": 0.9961389961389961,
+    "source_sha256": "e5492bcd046763a575faa49e615c85c3dfa2318ee635ec4c5e46abe3d5509559",
+    "status": "ready",
+    "template_length": 259,
+    "query_start": 8,
+    "query_end": 266,
+    "backbone_substituted_query_positions": [
+      125
+    ],
+    "sha256": "1d043b57f8797d31300d6fc7c45cee026f211d313419a00e35aefe0db2a25ae3",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "23BT",
+    "entity": "23BT_1",
+    "query_length": 285,
+    "uniprot_ids": [
+      "P25688"
+    ],
+    "acc": "P25688",
+    "url": "https://models.rcsb.org/AF_AFP25688F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "5b0ce1dd32afc9d081644b70149106a05f2dc8391a75c1faea6ec23965e5eba2",
+    "status": "ready",
+    "template_length": 285,
+    "query_start": 1,
+    "query_end": 285,
+    "backbone_substituted_query_positions": [],
+    "sha256": "3c7d45349316bca175919b9f1db8a23a1956804de13e43dd91f62c69071be60b",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "10EQ",
+    "entity": "10EQ_1",
+    "query_length": 907,
+    "uniprot_ids": [
+      "Q8VZF3"
+    ],
+    "acc": "Q8VZF3",
+    "url": "https://models.rcsb.org/AF_AFQ8VZF3F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9900771775082691,
+    "identity": 1.0,
+    "source_sha256": "3882ec3958801ee5fe69b010ea01995d57725cc319663144fb9b7d8ecbfa7d50",
+    "status": "ready",
+    "template_class": "partial_isoform_sensitivity",
+    "omitted_internal_query_positions": [
+      375
+    ],
+    "template_length": 898,
+    "query_start": 9,
+    "query_end": 907,
+    "backbone_substituted_query_positions": [],
+    "sha256": "a0f83e75b72551b6debfab1cde9b0e7cab857ddb8729b680feeb0d8c8c748ff7"
+  },
+  {
+    "pdb": "9XS0",
+    "entity": "9XS0_1",
+    "query_length": 636,
+    "uniprot_ids": [
+      "Q944G5"
+    ],
+    "acc": "Q944G5",
+    "url": "https://models.rcsb.org/AF_AFQ944G5F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "62bc2722a11b834617375e56c11cc5f8993908a3a583577b82e4ad996abe5612",
+    "status": "ready",
+    "template_length": 636,
+    "query_start": 1,
+    "query_end": 636,
+    "backbone_substituted_query_positions": [],
+    "sha256": "b7644562173957ebe6e77d758bfcd9125271c5bca57d768331b594c7d1c1eb77",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "28KR",
+    "entity": "28KR_1",
+    "query_length": 628,
+    "uniprot_ids": [
+      "O14975"
+    ],
+    "acc": "O14975",
+    "url": "https://models.rcsb.org/AF_AFO14975F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9872611464968153,
+    "identity": 1.0,
+    "source_sha256": "e543510f884948b7d0d8de02d81a26fa9685e7a1549c67d3e35835db81fa908d",
+    "status": "ready",
+    "template_length": 620,
+    "query_start": 1,
+    "query_end": 620,
+    "backbone_substituted_query_positions": [],
+    "sha256": "536dc4e8fd0b9559db2596a7c61427a04eaa181ba0ede379a517e8cfacb7d6a0",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "25JN",
+    "entity": "25JN_1",
+    "query_length": 798,
+    "uniprot_ids": [
+      "Q9M7K4"
+    ],
+    "acc": "Q9M7K4",
+    "url": "https://models.rcsb.org/AF_AFQ9M7K4F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9837092731829574,
+    "identity": 1.0,
+    "source_sha256": "45e112f0dc8694df3dda4d5a9eaec0fd4544568ec5eb095b4da65edaad2d8df8",
+    "status": "ready",
+    "template_length": 785,
+    "query_start": 14,
+    "query_end": 798,
+    "backbone_substituted_query_positions": [],
+    "sha256": "5b5d7f1d5bdb796e0cd17e517ce2f19b4ff212cbb60ebd3b1ede3c1b08fd11e6",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "26QF",
+    "entity": "26QF_1",
+    "query_length": 394,
+    "uniprot_ids": [
+      "Q16739"
+    ],
+    "acc": "Q16739",
+    "url": "https://models.rcsb.org/AF_AFQ16739F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "a3fc560c60e290ae896a85d251546eec5bdaab40f9213fa7306b233991cae2ea",
+    "status": "ready",
+    "template_length": 394,
+    "query_start": 1,
+    "query_end": 394,
+    "backbone_substituted_query_positions": [],
+    "sha256": "7c05c7ce3d5574edd79efa4b28d8e2cc6d12dac52fe08399f8a282d397e6a99f",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9V3T",
+    "entity": "9V3T_1",
+    "query_length": 476,
+    "uniprot_ids": [
+      "Q7Z2H8"
+    ],
+    "acc": "Q7Z2H8",
+    "url": "https://models.rcsb.org/AF_AFQ7Z2H8F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "377d628021ac69ae01411d692966316c06eaa89513be41dcc1008677baddea87",
+    "status": "ready",
+    "template_length": 476,
+    "query_start": 1,
+    "query_end": 476,
+    "backbone_substituted_query_positions": [],
+    "sha256": "3a3bd27ed0118600814083ce847e8af4240326919cec980a52ccc9072c309221",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "22XP",
+    "entity": "22XP_1",
+    "query_length": 264,
+    "uniprot_ids": [
+      "P00550"
+    ],
+    "acc": "P00550",
+    "url": "https://models.rcsb.org/AF_AFP00550F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "e0ced8dadaddef016d31d699957543642d4b57da38e34c4c8f2a95823ddfdc8a",
+    "status": "ready",
+    "template_length": 264,
+    "query_start": 1,
+    "query_end": 264,
+    "backbone_substituted_query_positions": [],
+    "sha256": "05710a2157df7911918af9517a970e1e5a7b11eec0cffd06723463b4ddf41955",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "29KM",
+    "entity": "29KM_1",
+    "query_length": 472,
+    "uniprot_ids": [
+      "P07908"
+    ],
+    "acc": "P07908",
+    "url": "https://models.rcsb.org/AF_AFP07908F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "3daa0af5de55a70ec2c7ebb4230e93f441ef7dffb00bc19cd714f675f5d504de",
+    "status": "ready",
+    "template_length": 472,
+    "query_start": 1,
+    "query_end": 472,
+    "backbone_substituted_query_positions": [],
+    "sha256": "1febfcf910f694d3de0e7ecb520be933115d1bf4adeee1649590919c6f43e902",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9XXE",
+    "entity": "9XXE_4",
+    "query_length": 377,
+    "uniprot_ids": [
+      "Q09293"
+    ],
+    "acc": "Q09293",
+    "url": "https://models.rcsb.org/AF_AFQ09293F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9734748010610079,
+    "identity": 1.0,
+    "source_sha256": "7c1767f585a8b2db5276dd0d77d17bea5d4af73898e312ae3bb378abb159b187",
+    "status": "ready",
+    "template_length": 367,
+    "query_start": 11,
+    "query_end": 377,
+    "backbone_substituted_query_positions": [],
+    "sha256": "e1acebe9942c5e457bf861fe4426d65b1aeb8704c52cc071ea2856728d586a0d",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9XXE",
+    "entity": "9XXE_3",
+    "query_length": 307,
+    "uniprot_ids": [
+      "O76616"
+    ],
+    "acc": "O76616",
+    "url": "https://models.rcsb.org/AF_AFO76616F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "8d56e517447b599f24b37dd743b471d307340fb989b972699e442cc934b81f67",
+    "status": "ready",
+    "template_length": 307,
+    "query_start": 1,
+    "query_end": 307,
+    "backbone_substituted_query_positions": [],
+    "sha256": "a4fae738c6ed4d2bcce3d11ce04864ed5903be31959d7792c38b2e937d3d9f15",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9XXE",
+    "entity": "9XXE_2",
+    "query_length": 113,
+    "uniprot_ids": [
+      "Q20057"
+    ],
+    "acc": "Q20057",
+    "url": "https://models.rcsb.org/AF_AFQ20057F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "e5483f7da61b73e5471e7bd3a1bf02e286885edc696e1d7d7acb3b54f67f7faf",
+    "status": "ready",
+    "template_length": 113,
+    "query_start": 1,
+    "query_end": 113,
+    "backbone_substituted_query_positions": [],
+    "sha256": "bc0ed3a22d7d72581cd576781bbce7354c5ac9f56f854c95c28b44f8c0bb09e8",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9XXE",
+    "entity": "9XXE_1",
+    "query_length": 142,
+    "uniprot_ids": [
+      "Q18490"
+    ],
+    "acc": "Q18490",
+    "url": "https://models.rcsb.org/AF_AFQ18490F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "ee8cbd70bf721ac0c2cc9175f84a8eb029197aee7e0bef5f61a39b140c26df0e",
+    "status": "ready",
+    "template_length": 142,
+    "query_start": 1,
+    "query_end": 142,
+    "backbone_substituted_query_positions": [],
+    "sha256": "3694adb5b8e718248211b9faf186af34ba6c24f678565232bf7eda777cbf6b46",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "40CV",
+    "entity": "40CV_1",
+    "query_length": 485,
+    "uniprot_ids": [
+      "P08684"
+    ],
+    "acc": "P08684",
+    "url": "https://models.rcsb.org/AF_AFP08684F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9876288659793815,
+    "identity": 1.0,
+    "source_sha256": "79dce8cd3d3c3f61cf7998113fa1fabfae3829ea0f4a2fa8f1f975653ef9ebd3",
+    "status": "ready",
+    "template_length": 479,
+    "query_start": 3,
+    "query_end": 481,
+    "backbone_substituted_query_positions": [],
+    "sha256": "63cc2913c81bb3f1d45224f5ddcb0a9fa4d189a71303443eaac57a4a4814a34e",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9SDH",
+    "entity": "9SDH_1",
+    "query_length": 478,
+    "uniprot_ids": [
+      "Q96GQ5"
+    ],
+    "acc": "Q96GQ5",
+    "url": "https://models.rcsb.org/AF_AFQ96GQ5F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 0.9790794979079498,
+    "identity": 1.0,
+    "source_sha256": "919e870bdd2884d6907ca740edaf5289489356db061c357e1bd5e77bc9e94a85",
+    "status": "ready",
+    "template_length": 468,
+    "query_start": 1,
+    "query_end": 468,
+    "backbone_substituted_query_positions": [],
+    "sha256": "7801fb3542816b18d5ac7fa09b4c8bc16609b73d073b31ec26ee2fd5713d7785",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "21LJ",
+    "entity": "21LJ_1",
+    "query_length": 525,
+    "uniprot_ids": [
+      "Q9H598"
+    ],
+    "acc": "Q9H598",
+    "url": "https://models.rcsb.org/AF_AFQ9H598F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "530c511aa303c653df7bea2affca9889a4e90a82e9b3f57bf51c160a91b90c45",
+    "status": "ready",
+    "template_length": 525,
+    "query_start": 1,
+    "query_end": 525,
+    "backbone_substituted_query_positions": [],
+    "sha256": "c7c41e1621e8818cbbd8dd93c1d08d8ffc3f94c6142570491d371f587843009f",
+    "template_class": "primary"
+  },
+  {
+    "pdb": "9JBT",
+    "entity": "9JBT_1",
+    "query_length": 569,
+    "uniprot_ids": [
+      "Q8N370"
+    ],
+    "acc": "Q8N370",
+    "url": "https://models.rcsb.org/AF_AFQ8N370F1.bcif",
+    "date": "2025-08-01",
+    "afdb_version": 6,
+    "coverage": 1.0,
+    "identity": 1.0,
+    "source_sha256": "b3b31545e7b24bed0fcc0b43b69bdbf21c1a91c41a8c0c7d1b12246580282d30",
+    "status": "ready",
+    "template_length": 569,
+    "query_start": 1,
+    "query_end": 569,
+    "backbone_substituted_query_positions": [],
+    "sha256": "a9a235fdbcb02de8bcbda477540f70b5fc4a9ff46dbeffbebc82fe4085ae826b",
+    "template_class": "primary"
+  }
+]
