@@ -1,0 +1,116 @@
+{
+  "excluded": "9XXE",
+  "analysis": "post hoc sensitivity",
+  "comparisons": [
+    {
+      "method_a": "MICA",
+      "method_b": "EModelX(+AF)",
+      "n_maps": 14,
+      "a_wins": 9,
+      "b_wins": 3,
+      "ties": 2,
+      "median_delta_a_minus_b": "0.0011",
+      "p_two_sided": 0.14599609375,
+      "p_holm": 0.2919921875
+    },
+    {
+      "method_a": "MICA",
+      "method_b": "ModelAngelo",
+      "n_maps": 14,
+      "a_wins": 12,
+      "b_wins": 2,
+      "ties": 0,
+      "median_delta_a_minus_b": "0.1201",
+      "p_two_sided": 0.012939453125,
+      "p_holm": 0.064697265625
+    },
+    {
+      "method_a": "MICA",
+      "method_b": "CryoAtom",
+      "n_maps": 14,
+      "a_wins": 12,
+      "b_wins": 2,
+      "ties": 0,
+      "median_delta_a_minus_b": "0.2081",
+      "p_two_sided": 0.012939453125,
+      "p_holm": 0.064697265625
+    },
+    {
+      "method_a": "MICA",
+      "method_b": "CryoZeta",
+      "n_maps": 14,
+      "a_wins": 0,
+      "b_wins": 14,
+      "ties": 0,
+      "median_delta_a_minus_b": "-0.0120",
+      "p_two_sided": 0.0001220703125,
+      "p_holm": 0.001220703125
+    },
+    {
+      "method_a": "EModelX(+AF)",
+      "method_b": "ModelAngelo",
+      "n_maps": 14,
+      "a_wins": 12,
+      "b_wins": 2,
+      "ties": 0,
+      "median_delta_a_minus_b": "0.1192",
+      "p_two_sided": 0.012939453125,
+      "p_holm": 0.064697265625
+    },
+    {
+      "method_a": "EModelX(+AF)",
+      "method_b": "CryoAtom",
+      "n_maps": 14,
+      "a_wins": 13,
+      "b_wins": 1,
+      "ties": 0,
+      "median_delta_a_minus_b": "0.2080",
+      "p_two_sided": 0.0018310546875,
+      "p_holm": 0.010986328125
+    },
+    {
+      "method_a": "EModelX(+AF)",
+      "method_b": "CryoZeta",
+      "n_maps": 14,
+      "a_wins": 0,
+      "b_wins": 14,
+      "ties": 0,
+      "median_delta_a_minus_b": "-0.01965",
+      "p_two_sided": 0.0001220703125,
+      "p_holm": 0.001220703125
+    },
+    {
+      "method_a": "ModelAngelo",
+      "method_b": "CryoAtom",
+      "n_maps": 14,
+      "a_wins": 7,
+      "b_wins": 7,
+      "ties": 0,
+      "median_delta_a_minus_b": "0.0073",
+      "p_two_sided": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "method_a": "ModelAngelo",
+      "method_b": "CryoZeta",
+      "n_maps": 14,
+      "a_wins": 0,
+      "b_wins": 13,
+      "ties": 1,
+      "median_delta_a_minus_b": "-0.15275",
+      "p_two_sided": 0.000244140625,
+      "p_holm": 0.001708984375
+    },
+    {
+      "method_a": "CryoAtom",
+      "method_b": "CryoZeta",
+      "n_maps": 14,
+      "a_wins": 0,
+      "b_wins": 14,
+      "ties": 0,
+      "median_delta_a_minus_b": "-0.27595",
+      "p_two_sided": 0.0001220703125,
+      "p_holm": 0.001220703125
+    }
+  ]
+}

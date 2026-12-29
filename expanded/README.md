@@ -37,3 +37,7 @@ Codex assisted with dataset selection, software execution, scoring, and report p
 [Read the three-page report](CryoEM_15_maps.pdf). CryoZeta had the highest mean TM-score (0.9920), followed by MICA (0.9004) and EModelX(+AF) (0.8925). Six of ten Holm-adjusted comparisons were significant. On 9XXE, MICA used 13 of 14 docked domains after three unsuccessful attempts to place the last domain. The full reference was retained. See [the scoring record](statistics/yale_inference.json). The 10EQ sensitivity run is incomplete and is excluded from these results.
 
 The final cohort is defined by the primary rows in analysis_manifest.tsv. The original panel.tsv predates the substitution of 32PZ for 10EQ. Use `python3 recheck/check.py` to verify all 95 entity-by-reference comparisons, or `bash recheck/run.sh` with MMseqs2 20-ae60e on PATH to repeat the searches. The historical archive serves as a proxy for CryoZeta. No qualifying alignment reached 30% identity. The test concerns identity under the specified span and E-value filters, with incomplete coverage of some training pools.
+
+### Exploratory sensitivity analysis
+
+Run `python3 statistics/sensitivity.py` to repeat all ten contrasts without 9XXE, the partial docking case. [Results](statistics/no_9XXE.json) use a separate Holm correction and are exploratory. The 15-map analysis remains primary. The first verified 29KM MICA score (0.7034) was retained. A duplicate full run gave 0.7035.
