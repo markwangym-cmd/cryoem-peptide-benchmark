@@ -41,3 +41,7 @@ The final cohort is defined by the primary rows in analysis_manifest.tsv. The or
 ### Exploratory sensitivity analysis
 
 Run `python3 statistics/sensitivity.py` to repeat all ten contrasts without 9XXE, the partial docking case. [Results](statistics/no_9XXE.json) use a separate Holm correction and are exploratory. The 15-map analysis remains primary. The first verified 29KM MICA score (0.7034) was retained. A duplicate full run gave 0.7035.
+
+### Individual test inputs
+
+[Download links and verified SHA-256 checksums](cohort/input_checksums.tsv) cover all 48 files in the archive. Select rows labeled primary for the 15-map comparison. EMDB map links point to gzip-compressed files. Verify the SHA-256 after decompression. Checksums refer to the December 2026 snapshot, as archive metadata may change.
