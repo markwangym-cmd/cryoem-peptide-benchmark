@@ -4,7 +4,7 @@ This analysis compares MICA, EModelX(+AF), ModelAngelo, CryoAtom and the hosted 
 
 The primary panel includes 32PZ. The separate, incomplete sensitivity set includes the original 10EQ target, whose canonical template omits Tyr375. See [the analysis manifest](cohort/analysis_manifest.tsv), [training-list audit](training/TRAINING_MANIFEST_AUDIT.md) and [reserve screening results](cohort/reserve_identity.tsv). The earlier 9UBC and 9WFO short-peptide study is retained at the repository root.
 
-The experimental inputs include the maps, experimental coordinates, sequences, source credits and checksums for all 16 accessions. [Experimental dataset](https://github.com/markwangym-cmd/cryoem-peptide-benchmark/releases/tag/panel-15-v1)
+The experimental inputs include the maps, experimental coordinates, sequences, source credits and checksums for all 16 accessions. [Zenodo dataset](https://doi.org/10.5281/zenodo.25765054) · [Single ZIP mirror](https://github.com/markwangym-cmd/cryoem-peptide-benchmark/releases/tag/panel-15-v1)
 
 Archive SHA-256: `03dd7a2ce4bcbbf3bf0d531855b46ec232e9a9a28efe2a3ea21989128ed19497`
 
